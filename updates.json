@@ -1,0 +1,280 @@
+{
+  "updates": [
+    {
+      "kind": "app",
+      "version": null,
+      "date": "2026-12-05",
+      "title": "App update",
+      "items": [
+        {
+          "type": "new",
+          "text": "Wallpapers from linked sources now open, preview and apply in the app"
+        },
+        {
+          "type": "new",
+          "text": "A clear message with Retry appears when a linked wallpaper can't be loaded"
+        },
+        {
+          "type": "new",
+          "text": "Wallpaper details now show the credit line for linked wallpapers"
+        },
+        {
+          "type": "improved",
+          "text": "Linked wallpapers load faster and use less data in cards"
+        },
+        {
+          "type": "improved",
+          "text": "Sharing a linked wallpaper no longer includes the source address"
+        }
+      ]
+    },
+    {
+      "kind": "content",
+      "version": null,
+      "date": "2026-12-05",
+      "title": "13 new wallpapers",
+      "items": [
+        {
+          "type": "new",
+          "text": "AMOLED +5"
+        },
+        {
+          "type": "new",
+          "text": "Dark +4"
+        },
+        {
+          "type": "new",
+          "text": "Live +3"
+        },
+        {
+          "type": "new",
+          "text": "Dreamscape +1"
+        }
+      ]
+    },
+    {
+      "kind": "app",
+      "version": null,
+      "date": "2026-12-03",
+      "title": "App update",
+      "items": [
+        {
+          "type": "new",
+          "text": "Collections: group your favorites into folders (Saved > Collections)"
+        },
+        {
+          "type": "new",
+          "text": "Long-press the heart or a saved card to add it to a collection"
+        },
+        {
+          "type": "new",
+          "text": "Quick Apply and Auto-change can use a collection as the source"
+        },
+        {
+          "type": "improved",
+          "text": "Removing a favorite now asks first if it is in collections"
+        },
+        {
+          "type": "new",
+          "text": "App changes now appear in What's new > Updates as APP UPDATE cards"
+        }
+      ]
+    },
+    {
+      "version": "v1.1.0",
+      "date": "2026-11-30",
+      "title": "Live wallpapers, downloads and Light theme",
+      "items": [
+        {
+          "type": "new",
+          "text": "Live wallpapers: browse the new Live category and set a video on your Home screen"
+        },
+        {
+          "type": "new",
+          "text": "Download wallpapers to your gallery (JAYNUS album)"
+        },
+        {
+          "type": "new",
+          "text": "Light theme (Settings > Appearance > Theme)"
+        },
+        {
+          "type": "new",
+          "text": "Redesigned Filters with live counts"
+        },
+        {
+          "type": "improved",
+          "text": "Quick Apply layout"
+        },
+        {
+          "type": "fix",
+          "text": "Fixed switching from one live wallpaper to another"
+        }
+      ]
+    },
+    {
+      "kind": "content",
+      "version": null,
+      "date": "2026-11-25",
+      "title": "57 new wallpapers",
+      "items": [
+        {
+          "type": "new",
+          "text": "New category: Live"
+        },
+        {
+          "type": "new",
+          "text": "Live +57"
+        }
+      ]
+    },
+    {
+      "version": "v1.0.2",
+      "date": "2026-11-19",
+      "title": "Quick Apply and new settings",
+      "items": [
+        {
+          "type": "new",
+          "text": "Quick Apply: long-press the center Apply button to pick a source and target"
+        },
+        {
+          "type": "new",
+          "text": "Undo after applying a wallpaper"
+        },
+        {
+          "type": "new",
+          "text": "New AMOLED Black theme"
+        },
+        {
+          "type": "new",
+          "text": "General settings: default target, haptics and confirmation"
+        },
+        {
+          "type": "new",
+          "text": "Wallpaper details with a screen match estimate"
+        },
+        {
+          "type": "improved",
+          "text": "Cleaner update notes layout"
+        },
+        {
+          "type": "fix",
+          "text": "Fixed settings sheets that would not open"
+        }
+      ]
+    },
+    {
+      "version": "v1.0.1",
+      "date": "2026-11-16",
+      "title": "220 wallpapers and a new What's new",
+      "items": [
+        {
+          "type": "new",
+          "text": "220 wallpapers across 4 categories, each with a quality badge (4K, 2K, FHD, HD)"
+        },
+        {
+          "type": "new",
+          "text": "What's new shows new wallpapers by day, plus these update notes"
+        },
+        {
+          "type": "improved",
+          "text": "Cleaner wallpaper names"
+        },
+        {
+          "type": "improved",
+          "text": "Catalog opens from cache at startup"
+        },
+        {
+          "type": "fix",
+          "text": "Fixed list items overlapping the system buttons"
+        }
+      ]
+    },
+    {
+      "kind": "content",
+      "version": null,
+      "date": "2026-11-14",
+      "title": "78 new wallpapers",
+      "items": [
+        {
+          "type": "new",
+          "text": "Dreamscape +26"
+        },
+        {
+          "type": "new",
+          "text": "Anime +24"
+        },
+        {
+          "type": "new",
+          "text": "Dark +15"
+        },
+        {
+          "type": "new",
+          "text": "AMOLED +13"
+        }
+      ]
+    },
+    {
+      "version": "v1.0.0",
+      "date": "2026-11-10",
+      "title": "First release",
+      "items": [
+        {
+          "type": "new",
+          "text": "Home, Wallpaper, Saved, Profile and Settings screens"
+        },
+        {
+          "type": "new",
+          "text": "Set wallpapers on Home, Lock or both screens"
+        },
+        {
+          "type": "new",
+          "text": "Categories: AMOLED, Anime, Dark, Dreamscape"
+        },
+        {
+          "type": "new",
+          "text": "Wallpapers load from the internet, so the app stays small"
+        }
+      ]
+    },
+    {
+      "kind": "content",
+      "version": null,
+      "date": "2026-11-10",
+      "title": "119 new wallpapers",
+      "items": [
+        {
+          "type": "new",
+          "text": "New category: AMOLED"
+        },
+        {
+          "type": "new",
+          "text": "New category: Anime"
+        },
+        {
+          "type": "new",
+          "text": "New category: Dark"
+        },
+        {
+          "type": "new",
+          "text": "New category: Dreamscape"
+        },
+        {
+          "type": "new",
+          "text": "AMOLED +43"
+        },
+        {
+          "type": "new",
+          "text": "Dark +26"
+        },
+        {
+          "type": "new",
+          "text": "Dreamscape +26"
+        },
+        {
+          "type": "new",
+          "text": "Anime +24"
+        }
+      ]
+    }
+  ]
+}
