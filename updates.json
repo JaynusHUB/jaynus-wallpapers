@@ -1,0 +1,259 @@
+{
+  "updates": [
+    {
+      "version": "v1.0.0",
+      "date": "2026-12-09",
+      "title": "First public release",
+      "items": [
+        {
+          "type": "new",
+          "text": "Hundreds of wallpapers across several categories, with quality badges"
+        },
+        {
+          "type": "new",
+          "text": "Set wallpapers on your Home screen, Lock screen or both"
+        },
+        {
+          "type": "new",
+          "text": "Live wallpapers for your Home screen"
+        },
+        {
+          "type": "new",
+          "text": "Download wallpapers to your gallery"
+        },
+        {
+          "type": "new",
+          "text": "Collections, favorites and Quick Apply"
+        },
+        {
+          "type": "new",
+          "text": "Dark, AMOLED Black and Light themes"
+        }
+      ]
+    },
+    {
+      "kind": "app",
+      "version": null,
+      "date": "2026-12-08",
+      "title": "App update",
+      "items": [
+        {
+          "type": "improved",
+          "text": "Faster wallpaper setting: the full image is ready before you tap"
+        },
+        {
+          "type": "improved",
+          "text": "Setting a wallpaper now shows progress right away"
+        },
+        {
+          "type": "improved",
+          "text": "Wallpapers you open are prepared in the background on Wi-Fi"
+        }
+      ]
+    },
+    {
+      "kind": "app",
+      "version": null,
+      "date": "2026-12-06",
+      "title": "App update",
+      "items": [
+        {
+          "type": "new",
+          "text": "Shows a safe restart screen instead of closing after an unexpected error"
+        },
+        {
+          "type": "fix",
+          "text": "Broken wallpaper entries no longer crash the app"
+        },
+        {
+          "type": "fix",
+          "text": "Downloads over 150 MB or with unsupported file types are now blocked"
+        },
+        {
+          "type": "improved",
+          "text": "Screen reader button labels are now all in English"
+        },
+        {
+          "type": "fix",
+          "text": "The hidden components screen no longer opens in the release app"
+        },
+        {
+          "type": "improved",
+          "text": "Fewer permissions: the app no longer asks to read your photos"
+        }
+      ]
+    },
+    {
+      "kind": "app",
+      "version": null,
+      "date": "2026-12-05",
+      "title": "App update",
+      "items": [
+        {
+          "type": "new",
+          "text": "Wallpapers from linked sources now open, preview and apply in the app"
+        },
+        {
+          "type": "new",
+          "text": "A clear message with Retry appears when a linked wallpaper can't be loaded"
+        },
+        {
+          "type": "new",
+          "text": "Wallpaper details now show the credit line for linked wallpapers"
+        },
+        {
+          "type": "improved",
+          "text": "Linked wallpapers load faster and use less data in cards"
+        },
+        {
+          "type": "improved",
+          "text": "Sharing a linked wallpaper no longer includes the source address"
+        },
+        {
+          "type": "improved",
+          "text": "Faster app start: first wallpapers appear sooner"
+        },
+        {
+          "type": "improved",
+          "text": "Smoother scrolling and filtering in wallpaper lists"
+        },
+        {
+          "type": "new",
+          "text": "Performance card in About App (test build only)"
+        }
+      ]
+    },
+    {
+      "kind": "content",
+      "version": null,
+      "date": "2026-12-05",
+      "title": "13 new wallpapers",
+      "items": [
+        {
+          "type": "new",
+          "text": "AMOLED +5"
+        },
+        {
+          "type": "new",
+          "text": "Dark +4"
+        },
+        {
+          "type": "new",
+          "text": "Live +3"
+        },
+        {
+          "type": "new",
+          "text": "Dreamscape +1"
+        }
+      ]
+    },
+    {
+      "kind": "app",
+      "version": null,
+      "date": "2026-12-03",
+      "title": "App update",
+      "items": [
+        {
+          "type": "new",
+          "text": "Collections: group your favorites into folders (Saved > Collections)"
+        },
+        {
+          "type": "new",
+          "text": "Long-press the heart or a saved card to add it to a collection"
+        },
+        {
+          "type": "new",
+          "text": "Quick Apply and Auto-change can use a collection as the source"
+        },
+        {
+          "type": "improved",
+          "text": "Removing a favorite now asks first if it is in collections"
+        },
+        {
+          "type": "new",
+          "text": "App changes now appear in What's new > Updates as APP UPDATE cards"
+        }
+      ]
+    },
+    {
+      "kind": "content",
+      "version": null,
+      "date": "2026-11-25",
+      "title": "57 new wallpapers",
+      "items": [
+        {
+          "type": "new",
+          "text": "New category: Live"
+        },
+        {
+          "type": "new",
+          "text": "Live +57"
+        }
+      ]
+    },
+    {
+      "kind": "content",
+      "version": null,
+      "date": "2026-11-14",
+      "title": "78 new wallpapers",
+      "items": [
+        {
+          "type": "new",
+          "text": "Dreamscape +26"
+        },
+        {
+          "type": "new",
+          "text": "Anime +24"
+        },
+        {
+          "type": "new",
+          "text": "Dark +15"
+        },
+        {
+          "type": "new",
+          "text": "AMOLED +13"
+        }
+      ]
+    },
+    {
+      "kind": "content",
+      "version": null,
+      "date": "2026-11-10",
+      "title": "119 new wallpapers",
+      "items": [
+        {
+          "type": "new",
+          "text": "New category: AMOLED"
+        },
+        {
+          "type": "new",
+          "text": "New category: Anime"
+        },
+        {
+          "type": "new",
+          "text": "New category: Dark"
+        },
+        {
+          "type": "new",
+          "text": "New category: Dreamscape"
+        },
+        {
+          "type": "new",
+          "text": "AMOLED +43"
+        },
+        {
+          "type": "new",
+          "text": "Dark +26"
+        },
+        {
+          "type": "new",
+          "text": "Dreamscape +26"
+        },
+        {
+          "type": "new",
+          "text": "Anime +24"
+        }
+      ]
+    }
+  ]
+}
